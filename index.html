@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian Saputra | Programmer & UI/UX Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="progress-bar"></div>
+
+    <button id="backToTop" class="magnetic" title="Kembali ke atas"><i class="fas fa-chevron-up"></i></button>
+
+    <header class="hero">
+        <div class="bg-watermark">PORTFOLIO</div>
+        
+        <nav class="top-nav">
+            <span class="sub-logo">PROGRAMMER & UI/UX DESIGNER</span>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#journey">JOURNEY</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <div class="nav-actions">
+                <span class="status"><span class="dot"></span> TERBUKA UNTUK KOLABORASI</span>
+                <button id="themeToggle" class="theme-toggle magnetic" title="Ganti Tema">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div class="hero-container">
+            <div class="hero-left fade-in">
+                <span class="greeting">Halo, Saya</span>
+                <h1 class="main-name">ADRIAN<br>SAPUTRA</h1>
+                <h2 class="job-title">JUNIOR WEB DEVELOPER & UI/UX ENTHUSIAST</h2>
+                <p class="hero-desc">
+                    Mahasiswa Teknik Informatika yang antusias membangun antarmuka web yang rapi dan aplikasi yang fungsional. Mengubah ide menjadi pengalaman digital interaktif, satu proyek demi satu proyek.
+                    <span class="accent-text">Menjembatani kode yang bersih dengan desain yang berpusat pada pengguna.</span>
+                </p>
+                <!-- PERUBAHAN 1: Grup tombol CTA + Unduh CV di Hero -->
+                <div class="hero-cta-group" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center;">
+                    <a href="#contact" class="btn-primary magnetic">Hubungi Saya <i class="fas fa-arrow-right"></i></a>
+                    <a href="assets/cv/CV_Adrian_Saputra.pdf" download="CV_M_Adrian_Saputra.pdf" class="btn-secondary magnetic">
+                        <i class="fas fa-file-arrow-down"></i> Unduh CV
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-center fade-in">
+                <div class="photo-wrapper">
+                    <img src="assets/img/karakter.jpg" alt="M Adrian Saputra">
+                    <div class="photo-gradient"></div>
+                </div>
+            </div>
+
+            <div class="hero-right fade-in">
+                <div class="stat-box">
+                    <h3 class="stat-number" data-target="6" data-suffix="+">0+</h3>
+                    <p>TEKNOLOGI & TOOLS</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="stat-number" data-target="8" data-suffix="+">0+</h3>
+                    <p>PROYEK WEB & UI</p>
+                </div>
+                <div class="stat-box">
+                    <h3 class="stat-number" data-target="100" data-suffix="%">0%</h3>
+                    <p>SEMANGAT BELAJAR</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>WEB DEVELOPMENT</span>
+                <span class="marquee-star">✦</span>
+                <span>UI/UX DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>GRAPHIC DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>CLEAN CODE</span>
+                <span class="marquee-star">✦</span>
+                <span>FRONTEND ENGINEERING</span>
+                <span class="marquee-star">✦</span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>WEB DEVELOPMENT</span>
+                <span class="marquee-star">✦</span>
+                <span>UI/UX DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>GRAPHIC DESIGN</span>
+                <span class="marquee-star">✦</span>
+                <span>CLEAN CODE</span>
+                <span class="marquee-star">✦</span>
+                <span>FRONTEND ENGINEERING</span>
+                <span class="marquee-star">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="about" id="about">
+        <div class="section-header">
+            <div>
+                <span class="section-sub">WHO I AM</span>
+                <h2 class="section-title">ABOUT ME</h2>
+            </div>
+            <span class="journey-badge">PROFIL SINGKAT</span>
+        </div>
+
+        <div class="about-container">
+            <div class="about-text fade-in">
+                <p class="about-lead">
+                    Saya <strong>M. Adrian Saputra</strong>, mahasiswa semester 3 program studi <strong>S1 Teknik Informatika</strong> yang berdomisili di Mataram, Indonesia.
+                </p>
+                <p>
+                    Berbekal latar belakang pendidikan SMK di jurusan <strong>Desain Komunikasi Visual (DKV)</strong>, saya terbiasa memperhatikan detail estetika, komposisi warna, dan tipografi sebelum mulai menulis baris kode. Perpaduan antara kepekaan visual dan logika pemrograman ini membantu saya merancang produk digital yang tidak hanya enak dipandang, tetapi juga mudah digunakan.
+                </p>
+                <p>
+                    Saat ini saya terus mengasah kemampuan di bidang pengembangan web (<em>front-end</em> & <em>back-end</em> dasar) serta perancangan antarmuka UI/UX melalui berbagai proyek kuliah maupun eksplorasi mandiri.
+                </p>
+            </div>
+
+            <div class="about-details fade-in">
+                <div class="detail-item">
+                    <span class="detail-label">NAMA LENGKAP</span>
+                    <span class="detail-value">M. Adrian Saputra</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">PENDIDIKAN SAAT INI</span>
+                    <span class="detail-value">S1 Teknik Informatika (Semester 3)</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">LATAR BELAKANG</span>
+                    <span class="detail-value">Alumni SMK — Desain Komunikasi Visual (DKV)</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">DOMISILI</span>
+                    <span class="detail-value">Mataram, Nusa Tenggara Barat, Indonesia</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">FOKUS UTAMA</span>
+                    <span class="detail-value">Web Development & UI/UX Design</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">STATUS</span>
+                    <span class="detail-value accent-status">Terbuka untuk Proyek & Magang</span>
+                </div>
+
+                <!-- PERUBAHAN 2: Kartu Aksi Unduh CV di About Me -->
+                <div class="cv-download-box" style="margin-top: 20px;">
+                    <a href="assets/cv/CV_Adrian_Saputra.pdf" download="CV_M_Adrian_Saputra.pdf" class="btn-primary magnetic">
+                        <i class="fas fa-download"></i> Unduh Curriculum Vitae (PDF)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+        <div class="section-header">
+            <div>
+                <span class="section-sub">WHAT I BUILD & DESIGN</span>
+                <h2 class="section-title">SELECTED PROJECTS</h2>
+            </div>
+            <a href="#journey" class="view-all">LIHAT PERJALANAN SAYA <i class="fas fa-arrow-down"></i></a>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-card fade-in">
+                <span class="card-num">01</span>
+                <div class="card-image">
+                    <i class="fas fa-mobile-screen-button card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>UI/UX CASE STUDY</h3>
+                    <p>DESAIN ANTARMUKA APLIKASI MOBILE</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">02</span>
+                <div class="card-image">
+                    <i class="fas fa-code card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>E-COMMERCE WEB</h3>
+                    <p>SISTEM TOKO ONLINE & WOOCOMMERCE</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">03</span>
+                <div class="card-image">
+                    <i class="fas fa-layer-group card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>DESIGN SYSTEM</h3>
+                    <p>KOMPONEN UI DASHBOARD MODERN</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card fade-in">
+                <span class="card-num">04</span>
+                <div class="card-image">
+                    <i class="fas fa-laptop-code card-icon"></i>
+                </div>
+                <div class="card-content">
+                    <h3>INTERACTIVE WEB</h3>
+                    <p>HALAMAN LANDING PAGE INTERAKTIF</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="comparison-wrapper fade-in">
+            <div class="comparison-header">
+                <div>
+                    <span class="section-sub">INTERACTIVE PREVIEW</span>
+                    <h3 class="comparison-title">DESIGN TO CODE</h3>
+                </div>
+                <p>Geser garis merah untuk membandingkan konsep wireframe awal dengan hasil implementasi kode.</p>
+            </div>
+
+            <div class="ba-slider" id="baSlider">
+                <div class="ba-image-after">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1200" alt="Final Code Output">
+                    <span class="ba-label label-after">FINAL CODE</span>
+                </div>
+                <div class="ba-image-before" id="baBefore">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&q=80&w=1200" alt="Wireframe Design">
+                    <span class="ba-label label-before">WIREFRAME / UI</span>
+                </div>
+                <div class="ba-handle" id="baHandle">
+                    <div class="ba-circle"><i class="fas fa-arrows-left-right"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="journey" id="journey">
+        <div class="section-header">
+            <div>
+                <span class="section-sub">MILESTONES & GROWTH</span>
+                <h2 class="section-title">LIFE JOURNEY (2022 — 2026)</h2>
+            </div>
+            <span class="journey-badge">DKV KE INFORMATIKA</span>
+        </div>
+
+        <div class="journey-timeline">
+            <!-- TAHUN 2022 -->
+            <div class="journey-item fade-in">
+                <div class="journey-dot"></div>
+                <div class="journey-content">
+                    <span class="journey-year">2022</span>
+                    <span class="journey-tag">FONDASI VISUAL</span>
+                    <h3>Starting DKV in Vocational High School</h3>
+                    
+                    <div class="journey-media">
+                        <img src="assets/img/journey-2022.jpg" alt="Awal Masuk SMK Jurusan DKV">
+                        <span class="journey-caption"><i class="fas fa-camera"></i> Dokumentasi awal masuk SMK jurusan DKV</span>
+                    </div>
+
+                    <p>Memulai perjalanan kreatif di jurusan Desain Komunikasi Visual (DKV), mempelajari teori warna, tipografi, tata letak, dan desain vektor menggunakan CorelDRAW serta Canva.</p>
+                </div>
+            </div>
+
+            <!-- TAHUN 2023 -->
+            <div class="journey-item fade-in">
+                <div class="journey-dot"></div>
+                <div class="journey-content">
+                    <span class="journey-year">2023</span>
+                    <span class="journey-tag">EKSPLORASI DESAIN</span>
+                    <h3>Branding, Print & Digital Media</h3>
+                    
+                    <div class="journey-media">
+                        <img src="assets/img/journey-2023.jpg" alt="Eksplorasi Desain Grafis dan Lab DKV">
+                        <span class="journey-caption"><i class="fas fa-camera"></i> Praktik lab desain grafis & produksi media cetak</span>
+                    </div>
+
+                    <p>Memperdalam kemampuan desain grafis mulai dari poster, konten media sosial, hingga identitas merek menggunakan CorelDRAW, Photoshop, dan Adobe Illustrator.</p>
+                </div>
+            </div>
+
+            <!-- TAHUN 2024 -->
+            <div class="journey-item fade-in">
+                <div class="journey-dot"></div>
+                <div class="journey-content">
+                    <span class="journey-year">2024</span>
+                    <span class="journey-tag">PKL & PORTOFOLIO KREATIF</span>
+                    <h3>Vocational Internship & Visual Projects</h3>
+                    
+                    <div class="journey-media">
+                        <img src="assets/img/journey-2024.jpg" alt="Suasana Praktik Kerja Lapangan">
+                        <span class="journey-caption"><i class="fas fa-camera"></i> Pembekalan Praktik Kerja Lapangan (PKL)</span>
+                    </div>
+
+                    <p>Mendapatkan pengalaman dan pembekalan alur kerja desain secara langsung saat Praktik Kerja Lapangan (PKL), menangani arahan visual, revisi, dan aset kreatif untuk kebutuhan nyata.</p>
+                </div>
+            </div>
+
+            <!-- TAHUN 2025 -->
+            <div class="journey-item fade-in">
+                <div class="journey-dot"></div>
+                <div class="journey-content">
+                    <span class="journey-year">2025</span>
+                    <span class="journey-tag">LANGKAH KE DUNIA TEKNOLOGI</span>
+                    <h3>Graduated DKV & Entered Informatics</h3>
+                    
+                    <div class="journey-media">
+                        <img src="assets/img/journey-2025.jpg" alt="Kelulusan SMK dan Awal Kuliah Informatika">
+                        <span class="journey-caption"><i class="fas fa-camera"></i> Kelulusan SMK & awal masuk kampus Teknik Informatika</span>
+                    </div>
+
+                    <p>Lulus dari SMK DKV dan mengambil langkah baru masuk ke S1 Teknik Informatika—mulai menulis baris kode HTML, CSS, dan logika pemrograman pertama dari nol.</p>
+                </div>
+            </div>
+
+            <!-- TAHUN 2026 -->
+            <div class="journey-item fade-in">
+                <div class="journey-dot"></div>
+                <div class="journey-content">
+                    <span class="journey-year">2026</span>
+                    <span class="journey-tag">SAAT INI — SEMESTER 3</span>
+                    <h3>Bridging Design Instincts & Code</h3>
+                    
+                    <div class="journey-media">
+                        <img src="assets/img/journey-2026.jpg" alt="Perkuliahan Semester 3 Teknik Informatika">
+                        <span class="journey-caption"><i class="fas fa-camera"></i> Lingkungan kampus & aktivitas coding semester 3</span>
+                    </div>
+
+                    <p>Saat ini menempuh semester 3, memadukan insting visual dari latar belakang DKV dengan pengembangan web (JavaScript, PHP, Python, MySQL) untuk membangun antarmuka yang bersih dan aplikasi web yang fungsional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education-skills" id="skills">
+        <div class="edu-skills-container">
+            <div class="skills-block fade-in">
+                <h2 class="section-title">EDUCATION & SKILLS</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">2025 - SEKARANG</span>
+                        <h4>B.Sc. in Informatics Engineering (S1 Teknik Informatika)</h4>
+                        <p>Mahasiswa Aktif Semester 3</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2022 - 2025</span>
+                        <h4>Vocational High School — Visual Communication Design (DKV)</h4>
+                        <p>Lulusan — Desain Grafis & Tata Letak Visual</p>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">TECH & DESIGN STACK</h3>
+                <div class="skills-badges">
+                    <span>CORELDRAW</span>
+                    <span>CANVA</span>
+                    <span>PHOTOSHOP</span>
+                    <span>FIGMA</span>
+                    <span>UI/UX DESIGN</span>
+                    <span>HTML / CSS</span>
+                    <span>JAVASCRIPT</span>
+                    <span>PHP / PYTHON</span>
+                    <span>MYSQL / SQL</span>
+                    <span>GIT & GITHUB</span>
+                </div>
+            </div>
+
+            <div class="process-block fade-in">
+                <h2 class="section-title">WORK PROCESS</h2>
+                
+                <ul class="process-list">
+                    <li>
+                        <span class="process-num">01</span>
+                        <div>
+                            <h4>BRIEF & DISCOVER</h4>
+                            <p>Memahami tujuan proyek, kebutuhan pengguna, dan persyaratan utama sistem.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="process-num">02</span>
+                        <div>
+                            <h4>FLOW & WIREFRAME</h4>
+                            <p>Memetakan struktur halaman, alur pengguna, dan aliran data dasar sebelum mendesain.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="process-num">03</span>
+                        <div>
+                            <h4>VISUAL & UI DESIGN</h4>
+                            <p>Merancang antarmuka yang bersih, tipografi, dan aset visual dengan menerapkan prinsip DKV.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="process-num">04</span>
+                        <div>
+                            <h4>CODE & INTEGRATE</h4>
+                            <p>Menerjemahkan desain visual menjadi halaman web responsif dengan logika yang berjalan baik.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="process-num">05</span>
+                        <div>
+                            <h4>TEST & LAUNCH</h4>
+                            <p>Mengecek responsivitas tampilan, memperbaiki bug, dan memublikasikan proyek akhir.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="quote-block fade-in">
+                <div class="quote-card">
+                    <span class="quote-icon">“</span>
+                    <blockquote>
+                        Desain yang baik memecahkan masalah manusia; kode yang baik menghidupkan solusi tersebut.
+                    </blockquote>
+                    <cite>— Adrian</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contact">
+        <div class="footer-container fade-in">
+            <div class="footer-left">
+                <h2 class="cta-title">LET'S BUILD<br>TOGETHER <span class="sparkle">✦</span></h2>
+                <p>Punya ide aplikasi atau butuh tampilan website yang modern? Hubungi saya langsung melalui WhatsApp, Instagram, atau Gmail.</p>
+                <span class="status-badge"><i class="fas fa-check-circle"></i> TERBUKA UNTUK PROYEK & KOLABORASI</span>
+            </div>
+
+            <div class="footer-middle">
+                <ul class="contact-links">
+                    <li>
+                        <a href="https://wa.me/6283837211525" target="_blank">
+                            <i class="fab fa-whatsapp"></i> +62 838-3721-1525 (WhatsApp)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/yan.putra011" target="_blank">
+                            <i class="fab fa-instagram"></i> @yan.putra011
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:adriansaputra@gmail.com">
+                            <i class="far fa-envelope"></i> adriansaputra@gmail.com
+                        </a>
+                    </li>
+                    <li>
+                        <a href="assets/cv/CV_Adrian_Saputra.pdf" download="CV_M_Adrian_Saputra.pdf">
+                            <i class="fas fa-file-pdf"></i> Unduh CV (PDF)
+                        </a>
+                    </li>
+                    <li>
+                        <span><i class="fas fa-map-marker-alt"></i> Mataram, Indonesia</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-right">
+                <div class="desktop-mockup">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=400" alt="Coding Workspace">
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Adrian Saputra. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
